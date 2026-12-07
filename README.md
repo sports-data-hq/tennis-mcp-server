@@ -33,7 +33,7 @@ Every tool works the same way: POST https://mcp.acesapi.com/v1/<tool>, JSON in, 
 ## AcesAPI at a glance
 
 - Tennis data and odds API: ATP and WTA tennis since 2007: sets, draws, rankings, head to head, surface Elo, sportsbook lines.
-- 14 tools, every one on the free plan. Each call costs 1 to 5 credits; the table below has every price.
+- 15 tools, every one on the free plan. Each call costs 1 to 5 credits; the table below has every price.
 - Free: 500 credits every month, no card. Plans: Starter $19/month (10,000 credits), Pro $49/month (30,000 credits), Scale $149/month (125,000 credits), Business $299/month (300,000 credits). Top-ups: 400 credits per $1, from $5.
 - MCP server: https://mcp.acesapi.com/mcp?key=YOUR_API_KEY (or the key in an `x-api-key` header; Claude and ChatGPT connect with a sign-in instead)
 - REST: POST https://mcp.acesapi.com/v1/<tool> with your key in an `x-api-key` header and the arguments as a JSON body.
@@ -44,7 +44,7 @@ Every tool works the same way: POST https://mcp.acesapi.com/v1/<tool>, JSON in, 
 
 | Credits | Tools |
 | --- | --- |
-| 1 | list_tournaments, search_players |
+| 1 | list_tournaments, search_players, get_data_status |
 | 2 | get_tournament, get_matches, get_schedule, get_match, get_rankings, get_ratings |
 | 3 | get_head_to_head, get_surface_splits, get_player_stats |
 | 5 | get_odds, get_player, get_player_matches |
@@ -197,7 +197,7 @@ See [`examples/README.md`](examples/README.md) for details. Get a free key (500 
 - **Google Sheets:** `=SDHQ("acesapi","list_tournaments")` fills a live table: https://sportsdatahq.com/sheets?utm_source=github&utm_medium=readme&utm_campaign=acesapi-mcp
 - **REST:** `POST https://mcp.acesapi.com/v1/<tool>` with an `x-api-key` header: https://acesapi.com/docs?utm_source=github&utm_medium=readme&utm_campaign=acesapi-mcp
 
-## Tools (14)
+## Tools (15)
 
 | Tool | What it returns |
 |------|-----------------|
@@ -215,6 +215,7 @@ See [`examples/README.md`](examples/README.md) for details. Get a free key (500 
 | `get_player_stats` | A player's season statistics from scores, by round and opponent rank |
 | `get_player` | Profile, ranking, ratings, career record, titles and recent matches |
 | `get_player_matches` | A player's matches with scores and ratings, filtered by season, surface or opponent |
+| `get_data_status` | How fresh each dataset is: last updated, update cadence and status |
 
 Leagues: tennis (default, ATP), wta (pass `league: "wta"` to any tool).
 
