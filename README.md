@@ -47,7 +47,7 @@ Every tool works the same way: POST https://mcp.acesapi.com/v1/<tool>, JSON in, 
 | 1 | list_tournaments, search_players, get_data_status |
 | 2 | get_tournament, get_matches, get_schedule, get_match, get_rankings, get_ratings |
 | 3 | get_head_to_head, get_surface_splits, get_player_stats |
-| 5 | get_odds, get_player, get_player_matches |
+| 5 | get_player, get_player_matches, get_odds |
 
 ```
 You:    "What is Carlos Alcaraz's record on clay against top-10 players?"
