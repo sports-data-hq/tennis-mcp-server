@@ -35,7 +35,7 @@ Every tool works the same way: POST https://mcp.acesapi.com/v1/<tool>, JSON in, 
 - Tennis data and odds API: ATP and WTA tennis since 2007: sets, draws, rankings, head to head, surface Elo, sportsbook lines.
 - 15 tools, every one on the free plan. Each call costs 1 to 5 credits; the table below has every price.
 - Free: 500 credits every month, no card. Plans: Starter $19/month (10,000 credits), Pro $49/month (30,000 credits), Scale $149/month (125,000 credits), Business $299/month (300,000 credits). Top-ups: 400 credits per $1, from $5.
-- MCP server: https://mcp.acesapi.com/mcp?key=YOUR_API_KEY (or the key in an `x-api-key` header; Claude and ChatGPT connect with a sign-in instead)
+- MCP server: https://mcp.acesapi.com/mcp (sign in when your client asks; no key needed)
 - REST: POST https://mcp.acesapi.com/v1/<tool> with your key in an `x-api-key` header and the arguments as a JSON body.
 - Python: `pip install acesapi`. JavaScript: `npm install acesapi`
 - Matches: Since 2007. ATP and WTA singles, main draws from 2007 and qualifying from 2022, with every set and tiebreak score.
@@ -149,7 +149,7 @@ This is a hosted (remote) MCP server over Streamable HTTP. There is nothing to i
 **Claude Code**
 
 ```bash
-claude mcp add --transport http acesapi "https://mcp.acesapi.com/mcp?key=YOUR_API_KEY"
+claude mcp add --transport http acesapi https://mcp.acesapi.com/mcp
 ```
 
 **Claude Desktop, Cursor and other clients**
@@ -158,18 +158,18 @@ claude mcp add --transport http acesapi "https://mcp.acesapi.com/mcp?key=YOUR_AP
 {
   "mcpServers": {
     "acesapi": {
-      "url": "https://mcp.acesapi.com/mcp?key=YOUR_API_KEY"
+      "url": "https://mcp.acesapi.com/mcp"
     }
   }
 }
 ```
 
-The key can also be sent as an `x-api-key` header or `Authorization: Bearer`. Connecting and listing tools works without a key; calling a tool needs one.
+Your client signs you in the first time it uses the server (in Claude Code, run `/mcp`). To use a key instead, set it as the environment variable `ACESAPI_API_KEY` yourself and reference it from the config (see [llms-install.md](llms-install.md)). Do not put a key in the URL, and do not paste it into a chat with an AI assistant. Connecting and listing tools works without a key; calling a tool needs one.
 
 **REST**
 
 ```bash
-curl -X POST https://mcp.acesapi.com/v1/list_tournaments -H "x-api-key: YOUR_API_KEY"
+curl -X POST https://mcp.acesapi.com/v1/list_tournaments -H "x-api-key: $ACESAPI_API_KEY"
 ```
 
 Every tool is `POST /v1/{tool}` with a JSON body.
