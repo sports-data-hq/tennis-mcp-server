@@ -33,7 +33,7 @@ Every tool works the same way: POST https://mcp.acesapi.com/v1/<tool>, JSON in, 
 ## AcesAPI at a glance
 
 - Tennis data and odds API: ATP and WTA tennis since 2007: sets, draws, rankings, head to head, surface Elo, sportsbook lines.
-- 15 tools, every one on the free plan. Each call costs 1 to 5 credits; the table below has every price.
+- 16 tools, every one on the free plan. Each call costs 1 to 10 credits; the table below has every price.
 - Free: 500 credits every month, no card. Plans: Starter $19/month (10,000 credits), Pro $49/month (30,000 credits), Scale $149/month (125,000 credits), Business $299/month (300,000 credits). Top-ups: 400 credits per $1, from $5.
 - MCP server: https://mcp.acesapi.com/mcp (sign in when your client asks; no key needed)
 - REST: POST https://mcp.acesapi.com/v1/<tool> with your key in an `x-api-key` header and the arguments as a JSON body.
@@ -48,6 +48,7 @@ Every tool works the same way: POST https://mcp.acesapi.com/v1/<tool>, JSON in, 
 | 2 | get_tournament, get_matches, get_schedule, get_match, get_rankings, get_ratings |
 | 3 | get_head_to_head, get_surface_splits, get_player_stats |
 | 5 | get_player, get_player_matches, get_odds |
+| 10 | get_slate |
 
 ```
 You:    "What is Carlos Alcaraz's record on clay against top-10 players?"
