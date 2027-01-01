@@ -14,14 +14,18 @@ Seasons: 2025, 2026. Season naming: the calendar year. Competitions, by their AP
 | `acesapi-atp-2025-players.csv` | 293 |
 | `acesapi-atp-2025-rankings.csv` | 150 |
 | `acesapi-atp-2025-tournaments.csv` | 61 |
-| `acesapi-atp-2026-matches.csv` | 3,876 |
-| `acesapi-atp-2026-players.csv` | 292 |
+| `acesapi-atp-2026-matches.csv` | 3,891 |
+| `acesapi-atp-2026-players.csv` | 294 |
 | `acesapi-atp-2026-rankings.csv` | 150 |
-| `acesapi-atp-2026-tournaments.csv` | 59 |
+| `acesapi-atp-2026-tournaments.csv` | 61 |
 | `acesapi-wta-2025-matches.csv` | 5,860 |
 | `acesapi-wta-2025-players.csv` | 547 |
 | `acesapi-wta-2025-rankings.csv` | 150 |
 | `acesapi-wta-2025-tournaments.csv` | 105 |
+| `acesapi-wta-2026-matches.csv` | 6,543 |
+| `acesapi-wta-2026-players.csv` | 620 |
+| `acesapi-wta-2026-rankings.csv` | 150 |
+| `acesapi-wta-2026-tournaments.csv` | 122 |
 
 ## Columns
 
